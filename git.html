@@ -25,13 +25,24 @@
         Lihat Git Log
     </button>
 
-    <pre id="logGit" style="display:none;"></pre>
+    <pre id="logGit" style="display:none;">
+         e3d4f8a Menambahkan tampilan git log --oneline
+         c2a8b17 Menambahkan tombol dan JavaScript
+         a5d7c91 Mengubah background menjadi gradient
+         7f4b6e2 Menambahkan style CSS
+         3b1d8a5 Initial commit
+    </pre>     
 
     <script>
         function tampilLog(){
-            document.getElementById("logGit").style.display="block"
+            let log = document.getElementById("logGit");
+            if(log.style.display==="none"){
+                log.style.display="block";
+            }else{
+                log.style.display="none";
+            }    
         }
+    }    
     </script>
-    
 </body>
 </html>
